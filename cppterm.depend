@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1797923518 source:c:\users\sasha\desktop\cppterm\project\main.cpp
+	<iostream>
+	"windows.h"
+	<vector>
+	<map>
+
+1797949534 source:c:\users\sasha\desktop\cppterm\project\colormode.cpp
+	"windows.h"
+	<iostream>
+
